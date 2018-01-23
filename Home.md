@@ -104,7 +104,7 @@ om2m.getResc(function (err, msg) {
 });
 ```
 
-<a name="API_getResc"></a>
+<a name="API_createApp"></a>
 <br />
 ********************************************
 ### createApp(appName, api, lbl, rr[, poa[, callback]])
@@ -137,7 +137,7 @@ om2m.createApp('MY_SENSOR', 'my_sensor', 'Type/sensor', trun, 'http://192.168.1.
 });
 ```
 
-<a name="API_getResc"></a>
+<a name="API_createCont"></a>
 <br />
 ********************************************
 ### createCont(appName, contName, mbs[, callback])
@@ -162,7 +162,7 @@ om2m.createCont('MY_SENSOR', 'DATA', 10, function (err, msg) {
 });
 ```
 
-<a name="API_getResc"></a>
+<a name="API_createDataInst"></a>
 <br />
 ********************************************
 ### createDataInst(appName, contName, category, value[, callback])
@@ -188,7 +188,7 @@ om2m.createDataInst('MY_SENSOR', 'DATA', temperature, { sensorValue: 25.6 }, fun
 });
 ```
 
-<a name="API_getResc"></a>
+<a name="API_createDescInst"></a>
 <br />
 ********************************************
 ### createDescInst(appName, contName, category, value[, callback])
